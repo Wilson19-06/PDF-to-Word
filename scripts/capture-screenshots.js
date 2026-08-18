@@ -3,7 +3,7 @@ const path = require("path");
 const puppeteer = require("puppeteer");
 
 const BASE = "http://localhost:3000";
-const OUT = path.join(__dirname, "docs", "screenshots");
+const OUT = path.join(__dirname, "..", "docs", "screenshots");
 
 async function shot(page, name) {
   await page.screenshot({
