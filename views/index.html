@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Moyun · PDF to Word</title>
+    <meta name="description" content="Convert PDF to Word online." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="__BASE__/styles.css" />
+  </head>
+  <body>
+    <div class="bg-noise" aria-hidden="true"></div>
+    <div class="bg-glow" aria-hidden="true"></div>
+
+    <header class="top">
+      <a class="brand" href="__BASE__/">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Moyun</span>
+      </a>
+      <nav class="top-nav">
+        <a href="__BASE__/" aria-current="page">Convert</a>
+        <a href="__BASE__/manual">User Manual</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="brand-hero">Moyun</p>
+        <h1>PDF to Word</h1>
+
+        <div class="uploader">
+          <label class="dropzone" id="dropzone" for="file-input">
+            <input
+              id="file-input"
+              name="file"
+              type="file"
+              accept="application/pdf,.pdf"
+              hidden
+            />
+            <span class="drop-icon" aria-hidden="true"></span>
+            <span class="drop-title">Drop a PDF here, or click to browse</span>
+            <span class="drop-hint">Text PDFs · max 20MB</span>
+            <span class="file-name" id="file-name" hidden></span>
+          </label>
+        </div>
+
+        <div class="status" id="status" hidden role="status"></div>
+        <div class="result" id="result" hidden></div>
+      </section>
+
+      <section class="recent" aria-labelledby="recent-title">
+        <h2 id="recent-title">Recent</h2>
+        <ul class="history-list" id="history-list">
+          <li class="empty">No conversions yet</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <span>Moyun PDF2Word</span>
+      <a href="__BASE__/manual">User Manual</a>
+    </footer>
+
+    <script>
+      window.APP_BASE = "__BASE__";
+    </script>
+    <script src="__BASE__/app.js"></script>
+  </body>
+</html>

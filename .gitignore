@@ -1,0 +1,12 @@
+node_modules/
+uploads/*
+!uploads/.gitkeep
+outputs/*
+!outputs/.gitkeep
+.env
+.DS_Store
+*.log
+.npm-cache/
+test-sample.pdf
+test-out.docx
+*.docx

@@ -1,0 +1,21 @@
+{
+  "name": "pdf-to-word",
+  "version": "1.0.0",
+  "description": "PDF 转 Word 云端转换系统（可部署到 cPanel）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "docx": "^9.5.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^2.2.0",
+    "pdfjs-dist": "^4.10.38",
+    "uuid": "^11.1.0"
+  }
+}
